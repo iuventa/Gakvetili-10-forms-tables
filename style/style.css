@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+table, tr, th, td{
+    border: 1px solid #640049;
+    border-collapse: collapse;
+}
+th, td{
+    padding: 12px;
+}
+form{
+    width: 400px;
+    margin: 50px auto;
+}
+form input{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px;
+}
